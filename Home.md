@@ -1,6 +1,7 @@
 # 회의 내용
 ## Daily Scrum
 - [06.09 Daily Scrum](https://github.com/nhnacademy-be10-WannaB/WannaB-wiki/wiki/06.09-Daily-Scrum)
+- [06.10 Daily Scrum](https://github.com/nhnacademy-be10-WannaB/WannaB-wiki/wiki/06.10-Daily-Scrum)
 
 <br>
 
