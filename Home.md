@@ -22,4 +22,6 @@
 <br>
 
 # 문서
+## 회원
+- [SCG, JWT 인증/인가 과정 정리](https://github.com/nhnacademy-be10-WannaB/WannaB-wiki/wiki/SCG,-JWT-%EC%9D%B8%EC%A6%9D-%EC%9D%B8%EA%B0%80-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EC%84%A4%EA%B3%84)
 
