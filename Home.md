@@ -29,4 +29,4 @@
 
 ## 회원
 - [SCG, JWT 인증/인가 과정 정리](https://github.com/nhnacademy-be10-WannaB/WannaB-wiki/wiki/SCG,-JWT-%EC%9D%B8%EC%A6%9D-%EC%9D%B8%EA%B0%80-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EC%84%A4%EA%B3%84)
-
+- [JWT 인증 ‐ 쿠키 vs 헤더 SSR환경에서 어디가 적합한가!?](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/JWT-%EC%9D%B8%EC%A6%9D-%E2%80%90-%EC%BF%A0%ED%82%A4-vs-%ED%97%A4%EB%8D%94-(SSR-%EA%B8%B0%EC%A4%80))
