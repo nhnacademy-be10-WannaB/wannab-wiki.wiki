@@ -13,7 +13,9 @@
 - [06.09 미팅 - 역할 분리, 프로젝트 개발 방향 논의](https://github.com/nhnacademy-be10-WannaB/WannaB-wiki/wiki/06.09-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 <br>
 
+## 주간 KPT 회고
+
+<br>
+
 # 문서
 
-# 회고
-## 주간 회고
