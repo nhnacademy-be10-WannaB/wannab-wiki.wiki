@@ -22,6 +22,7 @@
 
 ## 주간 KPT 회고
 - [06.13 Weekly Review](https://github.com/nhnacademy-be10-WannaB/WannaB-wiki/wiki/06.13-Weekly-Reivew)
+- [06.13 Weekly Review 후 개선회의](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/06.13-Weekly-Review-%ED%9B%84-%EA%B0%9C%EC%84%A0-%ED%9A%8C%EC%9D%98)
 
 
 <br>
