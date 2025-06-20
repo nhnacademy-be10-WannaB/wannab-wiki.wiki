@@ -9,6 +9,7 @@
 - [06.17 Daily Scrum](https://github.com/nhnacademy-be10-WannaB/WannaB-wiki/wiki/06.17-Daily-Scrum)
 - [06.18 Daily Scrum](https://github.com/nhnacademy-be10-WannaB/WannaB-wiki/wiki/06.18-Daily-Scrum)
 - [06.19 Daily Scrum](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/06.19-Daily-Scrum)
+- [06.20 Daily Scrum](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/06.20-Daily-Scrum)
 
 <br>
 
