@@ -1,15 +1,5 @@
 # 회의 내용
-## Daily Scrum
-- [06.09 Daily Scrum](https://github.com/nhnacademy-be10-WannaB/WannaB-wiki/wiki/06.09-Daily-Scrum)
-- [06.10 Daily Scrum](https://github.com/nhnacademy-be10-WannaB/WannaB-wiki/wiki/06.10-Daily-Scrum)
-- [06.11 Daily Scrum](https://github.com/nhnacademy-be10-WannaB/WannaB-wiki/wiki/06.11-Daily-Scrum)
-- [06.12 Daily Scrum](https://github.com/nhnacademy-be10-WannaB/WannaB-wiki/wiki/06.12-Daily-Scrum)
-- [06.13 Daily Scrum](https://github.com/nhnacademy-be10-WannaB/WannaB-wiki/wiki/06.13-Daily-Scrum)
-- [06.16 Daily Scrum](https://github.com/nhnacademy-be10-WannaB/WannaB-wiki/wiki/06.16-Daily-Scrum)
-- [06.17 Daily Scrum](https://github.com/nhnacademy-be10-WannaB/WannaB-wiki/wiki/06.17-Daily-Scrum)
-- [06.18 Daily Scrum](https://github.com/nhnacademy-be10-WannaB/WannaB-wiki/wiki/06.18-Daily-Scrum)
-- [06.19 Daily Scrum](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/06.19-Daily-Scrum)
-- [06.20 Daily Scrum](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/06.20-Daily-Scrum)
+- [6월 회의록](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/6%EC%9B%94-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 <br>
 
