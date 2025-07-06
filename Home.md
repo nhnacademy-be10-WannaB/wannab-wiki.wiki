@@ -1,5 +1,7 @@
 # 회의 내용
 - [6월 데일리 스크럼](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/6%EC%9B%94-Daily-Scrum)
+- [7월 데일리 스크럼](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/6%EC%9B%94-Daily-Scrum)
+
 
 <br>
 
