@@ -39,7 +39,6 @@
 				</dependencies>
 			</plugin>
 ```
-<img width="672" height="235" alt="image" src="https://github.com/user-attachments/assets/dfa7eb3a-88be-4dbd-8ad3-b34839fa6559" />
 
 - plugin에는 이렇게 추가
     - 마지막꺼 빨간색으로 나올수도 있음
