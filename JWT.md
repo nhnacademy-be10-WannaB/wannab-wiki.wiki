@@ -44,6 +44,20 @@ HS256 | HMAC + SHA-256 (가장 널리 사용)
 HS384 | HMAC + SHA-384
 HS512 | HMAC + SHA-512
 
+<p>비대칭키 기반(RSA, ECDSA) - 서명자와 검증자 분리가 필요한 환경</p>
+
+알고리즘 | 설명
+-- | --
+RS256 | RSA + SHA-256 (공개키/개인키 방식)
+RS384 | RSA + SHA-384
+RS512 | RSA + SHA-512
+ES256 | ECDSA + SHA-256 (타원곡선 암호방식)
+ES384 | ECDSA + SHA-384
+ES512 | ECDSA + SHA-512
+
+
+<h3></h3>
+<!-- notionvc: 01beb041-bb54-461d-b22c-5e0e2970dec1 -->
 
 <h3>jwt 유틸 클래스</h3>
 <pre><code class="language-jsx">package com.example.jwt.demo_jwt;
