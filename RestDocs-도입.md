@@ -39,11 +39,12 @@
 				</dependencies>
 			</plugin>
 ```
+<img width="672" height="235" alt="image" src="https://github.com/user-attachments/assets/dfa7eb3a-88be-4dbd-8ad3-b34839fa6559" />
 
 - plugin에는 이렇게 추가
     - 마지막꺼 빨간색으로 나올수도 있음
+<img width="672" height="235" alt="image" src="https://github.com/user-attachments/assets/d444562a-a5e5-49bd-9ff7-d8b67fa8ebb1" />
 
-![image.png](attachment:9e27fa17-9302-439b-9f69-9fad033d48c1:image.png)
 
 - 저도 이렇게 나옴;;
     - 왜이러는지 모르겠음
@@ -53,8 +54,8 @@
         
 
 # 2. 인텔리제이 플러그인 설치
+<img width="976" height="721" alt="image" src="https://github.com/user-attachments/assets/f82675a4-f3ce-4aba-8c46-7677f204ed0a" />
 
-![image.png](attachment:2f870e02-d2e9-49f2-89dd-39f8c3d5c510:image.png)
 
 - 없어도 되긴하는데 있으면 편함
 
@@ -129,7 +130,8 @@ import static org.springframework.restdocs.mockmvc.RestDocumentationRequestBuild
 
 # 4. 테스트 성공 후 target/generated-snippets 폴더 확인하기
 
-![image.png](attachment:eaa13012-bdd9-4e76-8152-d94e49f3f513:image.png)
+<img width="335" height="299" alt="image" src="https://github.com/user-attachments/assets/4c2e620f-a44d-4e56-8bb2-fc8219b938cb" />
+
 
 이렇게 문서가 만들어짐. 이런 문서를 스니펫이라고 함. 스니펫이라는게 조각이라는 뜻이니까 문서 조각들이구나~ 하고 이해하면 됨.
 
@@ -166,7 +168,8 @@ include::{snippets}/categories/create-parent/request-fields.adoc[]
 
 ### 다만들고 나면..
 
-![image.png](attachment:f46ec7ff-9433-48af-aef6-4272111f4cac:image.png)
+<img width="1459" height="589" alt="image" src="https://github.com/user-attachments/assets/9adf5064-b62f-45fc-b1af-0c8bd31c3f81" />
+
 
 - 이렇게 이쁘게 됨
 - 우리모두 이쁜 Rest docs를 써봐요~~
