@@ -20,7 +20,8 @@
 
 # 예시
 
-![image.png](attachment:12ca9653-49a3-4cdc-9899-c5d8657da1d9:image.png)
+<img width="2048" height="129" alt="image" src="https://github.com/user-attachments/assets/d1a1c7db-9ca8-4f81-b926-8c87a86d71f6" />
+
 
 - 완료 컬럼
     - 해당 API를 구현 완료했다면 `완료`로 바꿔주시면 됩니다
