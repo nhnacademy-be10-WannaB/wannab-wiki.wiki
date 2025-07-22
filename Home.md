@@ -30,3 +30,19 @@
 ## 회원
 - [SCG, JWT 인증/인가 과정 정리](https://github.com/nhnacademy-be10-WannaB/WannaB-wiki/wiki/SCG,-JWT-%EC%9D%B8%EC%A6%9D-%EC%9D%B8%EA%B0%80-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EC%84%A4%EA%B3%84)
 - [JWT 인증 ‐ 쿠키 vs 헤더 SSR환경에서 어디가 적합한가!?](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/JWT-%EC%9D%B8%EC%A6%9D-%E2%80%90-%EC%BF%A0%ED%82%A4-vs-%ED%97%A4%EB%8D%94-(SSR-%EA%B8%B0%EC%A4%80))
+
+https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/%5B%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81%5D-%EC%BF%A0%ED%8F%B0-%EC%A0%95%EC%B1%85-%EC%83%9D%EC%84%B1-%EC%A0%84%EB%9E%B5%ED%8C%A8%ED%84%B4-%EC%A0%81%EC%9A%A9-%EC%A0%95%EB%A6%AC
+
+https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C-%EC%9E%91%EC%84%B1-%EB%B0%A9%EB%B2%95
+
+https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/api%E2%80%90docs-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%90-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0
+
+https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Client-%E2%80%90-Front-%E2%80%90-Gateway-%E2%80%90-UserService-%EC%9D%B8%EC%A6%9D-%EC%9D%B8%EA%B0%80-%ED%9D%90%EB%A6%84
+
+https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/CSR,-SSR
+
+https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Gateway---Spring-Security-%EA%B3%B5%EB%B6%80-%EB%B0%8F-%EA%B3%A0%EB%AF%BC-%EB%82%B4%EC%9A%A9
+
+https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Hikari-%EB%B9%BC%EA%B3%A0-DBCP2%EB%A1%9C-%EB%B3%80%EA%B2%BD-%E2%80%90-%EB%A1%9C%EC%BB%AC---%EB%B0%B0%ED%8F%AC-%EC%B0%A8%EC%9D%B4%EC%A0%90
+
+https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/JWT
