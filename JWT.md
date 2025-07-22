@@ -55,7 +55,45 @@ ES256 | ECDSA + SHA-256 (타원곡선 암호방식)
 ES384 | ECDSA + SHA-384
 ES512 | ECDSA + SHA-512
 
+**주의할 점**
 
+1. payload에 사용자 정보를 저장 → 민감한 정보는 저장X
+
+jwt는 암호화가 아닌 base64로 인코딩된 문자열 → 디코딩 가능 : payload 내용을 알아낼 가능성이 있음
+
+1. jwt를 localStorage에 저장하면 xss에 취약함(자바 스크립트로 localStorage를 건드릴 수 있는듯함)
+
+그래서 쿠키에 저장하고 CSRF 대비책으로 http-only, secure 옵션을 사용하도록 함
+
+++ localStorage가 아닌 쿠키에 저장하면 직접 헤더를 설정할 필요없이 자동으로 요청에 붙어감 ^^>
+
+ㄴ→ 쿠키가 자동으로 요청에 붙어가도록 두면 각 rest api 서버에서 파싱하는 코드가 중복됨
+
+ㄴ→ jwt 토큰을 gateway에서 디코딩 → 파싱 → header에 붙임
+
+SSR(서버 사이드 렌더링)에서는 주로 HttpOnly + Secure + 쿠키로 jwt토큰을 저장
+
+httponly 옵션이 있으면 js에서는 쿠키를 읽어올 수 없음 → credential 옵션을 사용하여 직접 쿠키에 있는 Jwt 토큰을 확인할 수는없지만 js에서 비동기로 보내는 요청에 대해 쿠키를 자동전송할 수 있게 해줌
+
+### access, refresh Token
+
+access token : 인증된 사용자임을 증명하는 것(만료기간이 지나지 않았을 경우)
+
+refresh token : 사용자가 재 로그인 하는 번거로움을 없애기 위해 access token이 만료되고 refresh token이 만료되지 않았을 때 access token을 재발급 하는데 사용되는 것
+
+### FeignClient
+
+이 친구로 요청한 response의 쿠키는 client에게 가지 않음 → 왜? 브라우저가 아님
+
+jwt토큰을 쿠키를 저장하는 곳은 api를 호출하는 front 서버!
+
+토큰 발급 : client → front → gateway → user api(토큰 발급) → gateway → front(쿠키저장) → client(브라우저) 
+
+토큰 검증 : client → front(헤더에 토큰 저장) → gateway(토큰 검증) → api
+
+토큰 재발급 : client → front → gateway(재발급 예외처리) → front(예외처리 재발급 api 요청) → gateway → api(토큰 발급) → gateway → front(쿠키에 토큰 저장) → client(브라우저 쿠키 재발급 완료) → js에서 기존 요청 기억해서 다시 요청하기(어떻게하지..)
+
+### 토큰 저장
 <h3></h3>
 <!-- notionvc: 01beb041-bb54-461d-b22c-5e0e2970dec1 -->
 
