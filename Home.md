@@ -31,6 +31,8 @@
 - [SCG, JWT 인증/인가 과정 정리](https://github.com/nhnacademy-be10-WannaB/WannaB-wiki/wiki/SCG,-JWT-%EC%9D%B8%EC%A6%9D-%EC%9D%B8%EA%B0%80-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EC%84%A4%EA%B3%84)
 - [JWT 인증 ‐ 쿠키 vs 헤더 SSR환경에서 어디가 적합한가!?](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/JWT-%EC%9D%B8%EC%A6%9D-%E2%80%90-%EC%BF%A0%ED%82%A4-vs-%ED%97%A4%EB%8D%94-(SSR-%EA%B8%B0%EC%A4%80))
 
+
+
 - [\[리팩토링\] 쿠폰 정책 생성 전략패턴 적용 정리](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/%5B%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81%5D-%EC%BF%A0%ED%8F%B0-%EC%A0%95%EC%B1%85-%EC%83%9D%EC%84%B1-%EC%A0%84%EB%9E%B5%ED%8C%A8%ED%84%B4-%EC%A0%81%EC%9A%A9-%EC%A0%95%EB%A6%AC)
 - [API 명세서 작성 방법](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C-%EC%9E%91%EC%84%B1-%EB%B0%A9%EB%B2%95)
 - [api‐docs 프론트에 추가하기](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/api%E2%80%90docs-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%90-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
