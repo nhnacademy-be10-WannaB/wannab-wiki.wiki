@@ -54,3 +54,4 @@
 - [Code Convention](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Code-Convention)
 - [Git Flow](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Git-Flow)
 - [Git Repo 이름 GitIgnore 설정](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Git-Repo-%EC%9D%B4%EB%A6%84---GitIgnore-%EC%84%A4%EC%A0%95)
+- [Git Repo Project Init & 프로젝트 기본 세팅](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Git-Repo-Project-Init-&-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%B3%B8-%EC%84%B8%ED%8C%85)
