@@ -59,3 +59,16 @@
 - [개발환경과 배포환경에서 비밀정보 관리하기](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD%EA%B3%BC-%EB%B0%B0%ED%8F%AC%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%EB%B9%84%EB%B0%80%EC%A0%95%EB%B3%B4-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
 
 ## [📎세미나](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/%EC%84%B8%EB%AF%B8%EB%82%98)
+* [jwt - 박지후](https://github.com/user-attachments/files/21377114/jwt.1.pptx)
+
+* [아키텍쳐 전체 동작흐름 - 김훈민](https://github.com/user-attachments/files/21377124/default.pdf)
+
+* [Query-DSL - 정민수](https://github.com/user-attachments/files/21377126/Query-DSL.pdf)
+
+* [도커, 무중단 배포 - 고충원](https://www.figma.com/slides/LntgcCehaPu8KLkPFqMk1c/%EB%8F%84%EC%BB%A4--%EB%AC%B4%EC%A4%91%EB%8B%A8%EB%B0%B0%ED%8F%AC?node-id=1-42&t=9JazEyh7KkFQ1EiC-0)
+
+* [주문 - 임재은](https://github.com/user-attachments/files/21377146/default.pdf)
+
+* [OAuth - 양재원](https://github.com/user-attachments/files/21379322/OAuth.pdf)
+
+* [자바독스&랜덤함수 - 김영대](https://github.com/user-attachments/files/21377155/default.pptx)
