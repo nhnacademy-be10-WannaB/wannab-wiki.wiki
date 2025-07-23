@@ -1,4 +1,5 @@
 <img width="1150" height="1524" alt="image (1)" src="https://github.com/user-attachments/assets/5d12f10f-c8c9-4821-a773-1544fd73870e" />
+
 - Master 브랜치는 거의 최종에 병합할때만 쓰니까, 사용을 안한다고 보면 됩니다
 - 주로 Feature 브랜치와 Develop 브랜치를 쓰게 될텐데, Feature 브랜치는 무조건 Develop 브랜치에서 분기를 해야합니다.
     - Develop 브랜치에서 분기해야한다는 말은
