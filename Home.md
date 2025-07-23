@@ -50,6 +50,6 @@
 - [쿠폰 ERD ‐ 왜 이렇게 설계했는가!](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/%EC%BF%A0%ED%8F%B0-ERD-%E2%80%90-%EC%99%9C-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EC%84%A4%EA%B3%84%ED%96%88%EB%8A%94%EA%B0%80!)
 ## 컨벤션
 
-- [Git Branch & Commit Message Convention](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Git-Branch-&-Commit-Message-Convention)](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Git-Branch-&-Commit-Message-Convention)
-- [Code Convention](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Code-Convention)](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Code-Convention)
-- [Git Flow](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Git-Flow)](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Git-Flow)
+- [Git Branch & Commit Message Convention](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Git-Branch-&-Commit-Message-Convention)
+- [Code Convention](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Code-Convention)
+- [Git Flow](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Git-Flow)
