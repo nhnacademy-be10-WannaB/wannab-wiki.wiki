@@ -48,3 +48,8 @@
 - [자바스크립트로 유효성검사하기](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EB%A1%9C-%EC%9C%A0%ED%9A%A8%EC%84%B1%EA%B2%80%EC%82%AC%ED%95%98%EA%B8%B0)
 - [중간 유저 서비스 정리](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/%EC%A4%91%EA%B0%84-%EC%9C%A0%EC%A0%80-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%A0%95%EB%A6%AC)
 - [쿠폰 ERD ‐ 왜 이렇게 설계했는가!](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/%EC%BF%A0%ED%8F%B0-ERD-%E2%80%90-%EC%99%9C-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EC%84%A4%EA%B3%84%ED%96%88%EB%8A%94%EA%B0%80!)
+## 컨벤션
+
+- [[Git Branch & Commit Message Convention](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Git-Branch-&-Commit-Message-Convention)](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Git-Branch-&-Commit-Message-Convention)
+- [[Code Convention](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Code-Convention)](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Code-Convention)
+- [[Git Flow](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Git-Flow)](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Git-Flow)
