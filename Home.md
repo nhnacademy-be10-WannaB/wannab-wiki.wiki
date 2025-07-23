@@ -58,7 +58,7 @@
 - [개발 플로우 ‐ Project ~ Issue ~ 마무리 등](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/%EA%B0%9C%EB%B0%9C-%ED%94%8C%EB%A1%9C%EC%9A%B0-%E2%80%90-Project-~-Issue-~-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EB%93%B1)
 - [개발환경과 배포환경에서 비밀정보 관리하기](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD%EA%B3%BC-%EB%B0%B0%ED%8F%AC%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%EB%B9%84%EB%B0%80%EC%A0%95%EB%B3%B4-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
 
-## [📎세미나](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/%EC%84%B8%EB%AF%B8%EB%82%98)
+## 세미나
 * [jwt - 박지후](https://github.com/user-attachments/files/21377114/jwt.1.pptx)
 
 * [아키텍쳐 전체 동작흐름 - 김훈민](https://github.com/user-attachments/files/21377124/default.pdf)
