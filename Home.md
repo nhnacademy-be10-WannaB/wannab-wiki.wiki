@@ -53,3 +53,4 @@
 - [Git Branch & Commit Message Convention](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Git-Branch-&-Commit-Message-Convention)
 - [Code Convention](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Code-Convention)
 - [Git Flow](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Git-Flow)
+- [Git Repo 이름 GitIgnore 설정](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/Git-Repo-%EC%9D%B4%EB%A6%84---GitIgnore-%EC%84%A4%EC%A0%95)
