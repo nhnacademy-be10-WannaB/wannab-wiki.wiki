@@ -1,5 +1,5 @@
 ### 0. 우테코 포매터 파일
-```
+```xml
 This XML file does not appear to have any style information associated with it. The document tree is shown below.
 <code_scheme name="WootecoStyle">
 <script/>
