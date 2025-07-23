@@ -17,7 +17,7 @@
 - [06.13 Weekly Review 후 개선회의](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/06.13-Weekly-Review-%ED%9B%84-%EA%B0%9C%EC%84%A0-%ED%9A%8C%EC%9D%98)
 - [06.20 Weekly Review](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/06.20-Weekly-Review)
 - [06.27 Weekly Review](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/06.27-Weekly-Reivew)
-- [07.04 Weekly Review]()
+- [07.04 Weekly Review](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/07.04-Weekly-Reivew)
 - [07.11 Weekly Review]()
 
 
