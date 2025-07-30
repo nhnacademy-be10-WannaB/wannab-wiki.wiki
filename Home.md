@@ -72,3 +72,6 @@
 * [OAuth - 양재원](https://github.com/user-attachments/files/21379322/OAuth.pdf)
 
 * [자바독스&랜덤함수 - 김영대](https://github.com/user-attachments/files/21377155/default.pptx)
+
+* [TossPayments API 사용법 - 김동균](https://github.com/nhnacademy-be10-WannaB/wannab-wiki/wiki/TossPayments-API-%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95-%E2%80%90-%EA%B9%80%EB%8F%99%EA%B7%A0)
+
